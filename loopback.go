@@ -45,7 +45,7 @@ func doLoopback(ctx context.Context, conf *oauth2.Config) (*oauth2.Token, error)
 	rnd := rand.New(rand.NewSource(time.Now().UnixNano()))
 
 	var codeVerifier, state [64]byte
-	for i := 0; i < 64; i++ {
+	for i := range 64 {
 		r := rnd.Intn(len(codebytes))
 		codeVerifier[i] = codebytes[r]
 		r = rnd.Intn(len(codebytes))

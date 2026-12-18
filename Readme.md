@@ -1,7 +1,6 @@
 # OAuther
 
 [![Go Reference](https://pkg.go.dev/badge/github.com/bobg/oauther/v5.svg)](https://pkg.go.dev/github.com/bobg/oauther/v5)
-[![Go Report Card](https://goreportcard.com/badge/github.com/bobg/oauther/v5)](https://goreportcard.com/report/github.com/bobg/oauther/v5)
 
 This package contains convenience wrappers for Google’s OAuth library,
 and an implementation of [loopback authorization](https://developers.google.com/identity/protocols/oauth2/native-app#redirect-uri_loopback),
